@@ -1,0 +1,23 @@
+
+{
+    "Body" :
+    {"stkCallback":
+        {"MerchantRequestID":"c7e4-42c0-b476-32053384902b22211",
+            "CheckoutRequestID":"ws_CO_300720252158422707714158",
+             "ResultCode":0,
+             "ResultDesc":"The service request is processed successfully",
+             "CallbackMetadata":
+             {"Item":
+                [
+                    {"Name":"Amount","Value":1},
+                    {"Name":"MpesaReceiptNumber","Value":"TGU67ZWPHA"},
+
+                    {"Name":"Balance","Value":null},
+                     
+
+                        {"Name":"TransactionDate","Value":20250730215857},
+
+                        {"Name":"PhoneNumber","Value":254707714158}
+                        
+                        ]}}}}
+
